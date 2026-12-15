@@ -3,6 +3,7 @@
 --
 --   ```cpp    -> C++ (the style's default, with the extra EasyMT keywords)
 --   ```java   -> Java
+--   ```ada    -> Ada
 --   ```<else> -> no language
 
 function CodeBlock(block)
@@ -14,6 +15,8 @@ function CodeBlock(block)
   local options = ''
   if class == 'java' then
     options = '[language=Java]'
+  elseif class == 'ada' then
+    options = '[language=Ada]'
   elseif class ~= 'cpp' then
     options = '[language={}]'
   end
