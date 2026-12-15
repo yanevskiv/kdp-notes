@@ -10,6 +10,10 @@
 \newunicodechar{→}{\ensuremath{\rightarrow}}
 \newunicodechar{←}{\ensuremath{\leftarrow}}
 
+% Ubuntu Mono lacks CSP's □ and ‖; take the glyphs it lacks from DejaVu Sans Mono.
+\directlua{luaotfload.add_fallback("kdpmono", {"DejaVu Sans Mono:mode=node;"})}
+\setmonofont{Ubuntu Mono}[Scale=MatchLowercase, RawFeature={fallback=kdpmono}]
+
 % Warm paper tones and orange accents, inspired by the x86-64 book.
 \definecolor{kdp-charcoal}{HTML}{2A2A2A}
 \definecolor{kdp-accent}{HTML}{E85D3F}
