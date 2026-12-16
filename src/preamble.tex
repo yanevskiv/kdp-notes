@@ -33,6 +33,18 @@
 \setlist{leftmargin=*, topsep=4pt, itemsep=2pt, parsep=0pt}
 \captionsetup{font=small, labelfont={bf,color=kdp-accent}, skip=6pt}
 
+% Go, which listings lacks; its concurrency keywords are gold.
+\lstdefinelanguage{Go}{
+    sensitive=true,
+    morekeywords={break, case, const, continue, default, defer, else, fallthrough, for, func, goto, if, import, interface, map, package, range, return, struct, switch, type, var, true, false, nil, int, bool, string, byte, rune, error},
+    morekeywords=[2]{go, chan, select},
+    morecomment=[l]{//},
+    morecomment=[s]{/*}{*/},
+    morestring=[b]",
+    morestring=[b]',
+    morestring=[b]`
+}
+
 % Fenced Markdown blocks reach this style through tools/listings.lua.
 \lstdefinestyle{kdp-style}{
     language=C++,

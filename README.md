@@ -25,7 +25,7 @@ make book
 The result is `build/kdp-notes.pdf`. Markdown remains the source: Pandoc uses
 its default LaTeX template, `metadata.yaml` sets the fonts and A4 page layout,
 and `src/preamble.tex` styles the title page, headings, running headers,
-captions, and code listings. `tools/listings.lua` preserves the C++, Java and Ada
+captions, and code listings. `tools/listings.lua` preserves the C++, Java, Ada and Go
 listings and EasyMT keyword highlighting.
 
 The warm palette and chapter design are inspired by Eden Gilbert Kiseka's
@@ -43,7 +43,7 @@ The first chapter explores various spinlock algorithms
  6. Bakery algorithm
  7. CLH algorithm
 
-The rest of the chapters of the book explore the same problems using different synchronization primitives: semaphores, regions, monitors, mailboxes, CSP, C-Linda and rendezvous. The following is the structure of each chapter.
+The rest of the chapters of the book explore the same problems using different synchronization primitives: semaphores, regions, monitors, mailboxes, CSP, C-Linda, Go and rendezvous. The following is the structure of each chapter.
 
  1. Introduction
  2. Simple synchronization

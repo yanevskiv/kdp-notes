@@ -4,6 +4,7 @@
 --   ```cpp    -> C++ (the style's default, with the extra EasyMT keywords)
 --   ```java   -> Java
 --   ```ada    -> Ada
+--   ```go     -> Go (defined in src/preamble.tex)
 --   ```<else> -> no language
 
 function CodeBlock(block)
@@ -17,6 +18,8 @@ function CodeBlock(block)
     options = '[language=Java]'
   elseif class == 'ada' then
     options = '[language=Ada]'
+  elseif class == 'go' then
+    options = '[language=Go]'
   elseif class ~= 'cpp' then
     options = '[language={}]'
   end
