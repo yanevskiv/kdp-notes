@@ -45,6 +45,18 @@
     morestring=[b]`
 }
 
+% MPD, the notation of the slides on RPC and rendezvous; its keywords match in any case.
+\lstdefinelanguage{MPD}{
+    sensitive=false,
+    morekeywords={module, body, end, op, proc, process, returns, if, else, while, for, to, st, int, bool, char, real, sem, const, type, true, false, skip, and, by, val, var, res, result, write},
+    morekeywords=[2]{call, send, receive, in, ni},
+    morecomment=[l]{\#},
+    morecomment=[l]{//},
+    morecomment=[s]{/*}{*/},
+    morestring=[b]",
+    morestring=[b]'
+}
+
 % Fenced Markdown blocks reach this style through tools/listings.lua.
 \lstdefinestyle{kdp-style}{
     language=C++,

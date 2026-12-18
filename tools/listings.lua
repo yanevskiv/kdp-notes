@@ -5,6 +5,7 @@
 --   ```java   -> Java
 --   ```ada    -> Ada
 --   ```go     -> Go (defined in src/preamble.tex)
+--   ```mpd    -> MPD (defined in src/preamble.tex)
 --   ```<else> -> no language
 
 function CodeBlock(block)
@@ -20,6 +21,8 @@ function CodeBlock(block)
     options = '[language=Ada]'
   elseif class == 'go' then
     options = '[language=Go]'
+  elseif class == 'mpd' then
+    options = '[language=MPD]'
   elseif class ~= 'cpp' then
     options = '[language={}]'
   end
