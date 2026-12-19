@@ -49,12 +49,13 @@ The rest of the chapters of the book explore the same problems using different s
  2. Simple synchronization
  3. Mutual exclusion
  4. Producers and consumers
- 5. Barrier synchronization
- 6. Shortest job next
- 7. Sleeping barber
- 8. Readers and writers
- 9. Cigarette smokers
- 10. Dining philosophers
+ 5. Atomic broadcast
+ 6. Barrier synchronization
+ 7. Shortest job next
+ 8. Sleeping barber
+ 9. Readers and writers
+ 10. Cigarette smokers
+ 11. Dining philosophers
 
 
 ## Syntax
