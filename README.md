@@ -56,6 +56,7 @@ The rest of the chapters of the book explore the same problems using different s
  9. Readers and writers
  10. Cigarette smokers
  11. Dining philosophers
+ 12. Bus station
 
 
 ## Syntax
