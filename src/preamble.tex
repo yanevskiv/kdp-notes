@@ -33,6 +33,13 @@
 \setlist{leftmargin=*, topsep=4pt, itemsep=2pt, parsep=0pt}
 \captionsetup{font=small, labelfont={bf,color=kdp-accent}, skip=6pt}
 
+% CSP, as the notes write it.
+\lstdefinelanguage{CSP}{
+    sensitive=true,
+    morekeywords={const, integer, boolean, character, real, true, false, mod, div, and, or, xor, not, skip},
+    morecomment=[l]{--}
+}
+
 % Go, which listings lacks; its concurrency keywords are gold.
 \lstdefinelanguage{Go}{
     sensitive=true,

@@ -4,6 +4,7 @@
 --   ```cpp    -> C++ (the style's default, with the extra EasyMT keywords)
 --   ```java   -> Java
 --   ```ada    -> Ada
+--   ```csp    -> CSP (defined in src/preamble.tex)
 --   ```go     -> Go (defined in src/preamble.tex)
 --   ```mpd    -> MPD (defined in src/preamble.tex)
 --   ```<else> -> no language
@@ -19,6 +20,8 @@ function CodeBlock(block)
     options = '[language=Java]'
   elseif class == 'ada' then
     options = '[language=Ada]'
+  elseif class == 'csp' then
+    options = '[language=CSP]'
   elseif class == 'go' then
     options = '[language=Go]'
   elseif class == 'mpd' then

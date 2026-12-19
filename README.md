@@ -25,7 +25,7 @@ make book
 The result is `build/kdp-notes.pdf`. Markdown remains the source: Pandoc uses
 its default LaTeX template, `metadata.yaml` sets the fonts and A4 page layout,
 and `src/preamble.tex` styles the title page, headings, running headers,
-captions, and code listings. `tools/listings.lua` preserves the C++, Java, Ada, Go and MPD
+captions, and code listings. `tools/listings.lua` preserves the C++, Java, Ada, CSP, Go and MPD
 listings and EasyMT keyword highlighting.
 
 The warm palette and chapter design are inspired by Eden Gilbert Kiseka's
