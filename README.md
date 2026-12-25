@@ -22,7 +22,15 @@ Install Pandoc, LuaLaTeX (TeX Live), and the Ubuntu and Ubuntu Mono fonts, then 
 make book
 ```
 
-The result is `build/kdp-notes.pdf`. Markdown remains the source: Pandoc uses
+The result is `build/kdp-notes.pdf`. To build every chapter as its own PDF, or
+just one of them, run:
+
+```sh
+make chapters
+make build/03-kdp-regioni.pdf
+```
+
+Markdown remains the source: Pandoc uses
 its default LaTeX template, `metadata.yaml` sets the fonts and A4 page layout,
 and `src/preamble.tex` styles the title page, headings, running headers,
 captions, and code listings. `tools/listings.lua` preserves the C++, Java, Ada, CSP, Go and MPD
