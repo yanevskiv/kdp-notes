@@ -14,6 +14,20 @@
 
 It's written in Markdown and built with pandoc (LuaLaTeX). It's only available in the Serbian language though a translation into other languages is in progress.
 
+## Chapters
+The [whole booklet](pdf/kdp-notes.pdf) is one PDF, and each chapter is also available on its own:
+
+ 1. [Spinlock algoritmi](pdf/01-kdp-spinlock.pdf)
+ 2. [Semafori](pdf/02-kdp-semafori.pdf)
+ 3. [Regioni](pdf/03-kdp-regioni.pdf)
+ 4. [Monitori](pdf/04-kdp-monitori.pdf)
+ 5. [Sandučići](pdf/05-kdp-sanducici.pdf)
+ 6. [CSP](pdf/06-kdp-csp.pdf)
+ 7. [C-Linda](pdf/07-kdp-c-linda.pdf)
+ 8. [Go](pdf/08-kdp-go.pdf)
+ 9. [Randevu](pdf/09-kdp-randevu.pdf)
+ 10. [RPC](pdf/10-kdp-rpc.pdf)
+
 ## Building the PDF
 
 Install Pandoc, LuaLaTeX (TeX Live), and the Ubuntu and Ubuntu Mono fonts, then run:
